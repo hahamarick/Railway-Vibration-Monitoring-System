@@ -1,0 +1,47 @@
+<?xml version="1.0"?>  
+<!-- MRT Parameeter Setting -->
+<MRTConfig>
+    <BasicConfig>
+        <Null>NuLL</Null>
+    </BasicConfig>
+    <TimeMesConfig>
+        <BasicParam>
+            <ZeroTime>0</ZeroTime>
+            <NoiseConstantTime>0</NoiseConstantTime>
+            <DispTimeInterval>0</DispTimeInterval>
+            <NoiseResampling>0</NoiseResampling>
+        </BasicParam>
+        <ISOParam>
+            <CostantTime>1</CostantTime>
+            <Width>1</Width>
+            <OverValueX>0</OverValueX>
+            <OverValueY>0</OverValueY>
+            <OverValueZ>0</OverValueZ>
+        </ISOParam>
+        <VarianceParam>
+            <CutFreq>7</CutFreq>
+            <Winow>2</Winow>
+            <Decrease>0.2</Decrease>
+            <Coffe>1</Coffe>
+            <OverValueX>1, 2, 3</OverValueX>
+            <OverValueY>24</OverValueY>
+            <OverValueZ>0</OverValueZ>
+        </VarianceParam>
+        <NearPeakParam>
+            <CutFreq>7</CutFreq>
+            <Accuracy>0.01</Accuracy>
+            <Width>0.125</Width>
+            <DecayValue>0.001</DecayValue>
+            <OverValueX>0</OverValueX>
+            <OverValueY>0</OverValueY>
+            <OverValueZ>0</OverValueZ>
+        </NearPeakParam>
+        <RMSParam>
+            <Width>1</Width>
+            <DecayValue>0.1</DecayValue>
+            <OverValueX>0</OverValueX>
+            <OverValueY>0</OverValueY>
+            <OverValueZ>0</OverValueZ>
+        </RMSParam>
+    </TimeMesConfig>
+</MRTConfig>
